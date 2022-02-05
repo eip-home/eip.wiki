@@ -1,1 +1,0 @@
-Specification page for EIP

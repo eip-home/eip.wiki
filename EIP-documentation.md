@@ -1,6 +1,6 @@
 ### EIP problem statement
 
-### EIP use cases
+### [EIP use cases](https://github.com/eip-home/eip/wiki/EIP-use-cases)
 
 ##### Redundancy Protection / "Live-live" methodology
 

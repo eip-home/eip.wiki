@@ -8,6 +8,6 @@
 
 ### EIP architecture
 
-### EIP protocol specification
+### [EIP protocol specification](https://github.com/eip-home/eip/wiki/EIP-protocol-specification)
 
-* [EIP Headers Definitions](https://eip-home.github.io/eip-headers/#go.draft-eip-headers-definitions.txt)
+##### EIP Headers Definition (https://github.com/eip-home/eip/wiki/EIP-protocol-specification#eip-headers-definitions)

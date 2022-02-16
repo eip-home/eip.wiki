@@ -2,9 +2,9 @@
 
 ### EIP use cases
 
-#### Redundancy Protection / "Live-live" methodology
+##### Redundancy Protection / "Live-live" methodology
 
-#### Queue occupancy monitoring 
+##### Queue occupancy monitoring 
 
 ### EIP architecture
 

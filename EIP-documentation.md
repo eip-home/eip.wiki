@@ -10,4 +10,4 @@
 
 ### [EIP protocol specification](https://github.com/eip-home/eip/wiki/EIP-protocol-specification)
 
-##### EIP Headers Definition (https://github.com/eip-home/eip/wiki/EIP-protocol-specification#eip-headers-definitions)
+##### [EIP Headers Definition](https://github.com/eip-home/eip/wiki/EIP-protocol-specification#eip-headers-definitions)

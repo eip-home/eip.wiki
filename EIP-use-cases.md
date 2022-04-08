@@ -16,3 +16,10 @@ occupancy (QO) in the EIP headers. This information will be collected by routers
 and can be used by AI algorithms to reconfigure/optimize the network.
 
 See details [here](https://github.com/eip-home/eip/wiki/Queue-occupancy-monitoring)
+
+## Energy Aware Networking
+
+(contributors: Giulio Sidoretti, Stefano Salsano)
+
+See details [here](https://github.com/eip-home/eip/wiki/Energy-Aware-Networking)
+

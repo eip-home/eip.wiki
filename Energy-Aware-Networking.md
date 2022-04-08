@@ -1,0 +1,1 @@
+In this page we discuss the use of EIP for Energy Aware Networking

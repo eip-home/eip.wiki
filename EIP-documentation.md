@@ -6,7 +6,7 @@
 
 ### EIP architecture
 
-##### [EIP Architecture and Framework draft](https://eip-home.github.io/eip-arch/draft-eip-arch.html)
+##### [EIP Architecture and Framework Draft](https://eip-home.github.io/eip-arch/draft-eip-arch.html)
 
 ### EIP protocol specification]
 

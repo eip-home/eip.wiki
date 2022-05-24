@@ -8,6 +8,5 @@ EIP can be used to gather detailed information in real-time from nodes and links
 # Innovative approach
 
 EIP can be used to instruct nodes to perform some actions based on the node state and on the information collected in the packet
-Example: source writes an "energy budget" in the packet, transit nodes decrease the budget with the energy consumed locally and write the new budget into the packet, transit nodes drop the packet if the budget goes to zero. Careful analysis and/or simulation is needed to check that such "backpressure" contributes to an overall energy saving (e.g. by changing  the network usage pattern into a less energy-intensive one).
 
 
